@@ -4,5 +4,5 @@
 |2|1310|Aditi|Proximity Sensors|The inductive proximity sensor uses the  electromagnetic fields to detect the presence and position of materials to be stamped, enabling the machine to operate accurately and efficiently.|
 |3|1358|Sugnyani|Servo Motor|The servo motor is used to control the movement of the stamping head .The control system sends signals to the servo motor to move the stamping head to desired position.|
 |4|1358|Sugnyani|Dc Motor|It is used to drive the stamping mechanism.They are used for their ability to provide precise control of rotation speed and torque.| 
-|5|1326|Shridhar|Conveyor Belt|It involves a motor that drives a series of pulleys to move the belt in continuous loop to transport materials or products from one process to another.|
+|5|1326|Shridhar|Conveyor Belt|It involves a motor that drives a series of pulleys to move the belt in continuous loop to transport materials or products from one position to another position.|
 |6|1326|Shridhar|
