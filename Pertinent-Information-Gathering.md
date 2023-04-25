@@ -1,6 +1,6 @@
 |Sl No.|Roll No.|Student Name|Components Or parts used| Mechanism/working Principle Identified|Links|
 |------|--------|------------|------------------------|---------------------------------------|-----|
-|1|1310|Aditi|Photo Electric Sensors|Photoelectric sensors can be used to detect the presence or absence of a workpiece, trigger the stamping process, and ensure that the stamping is accurate and consistent.|
+|1|1310|Aditi|Photo Electric Sensors|Photoelectric sensors can be used to detect the presence or absence of a workpiece, trigger the stamping process, and ensure that the stamping is accurate and consistent.|https://www.ia.omron.com/support/guide/43/introduction.html|
 |2|1310|Aditi|Proximity Sensors|The inductive proximity sensor uses the  electromagnetic fields to detect the presence and position of materials to be stamped, enabling the machine to operate accurately and efficiently.|
 |3|1358|Sugnyani|Servo Motor|The servo motor is used to control the movement of the stamping head .The control system sends signals to the servo motor to move the stamping head to desired position.|https://en.m.wikipedia.org/wiki/Servomotor|
 |4|1358|Sugnyani|Dc Motor|It is used to drive the stamping mechanism.They are used for their ability to provide precise control of rotation speed and torque.| https://en.m.wikipedia.org/wiki/DC_motor|
