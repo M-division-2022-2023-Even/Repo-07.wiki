@@ -60,10 +60,11 @@ Design and develop an office assistant bot that is capable of performing the tas
 ## 3.5 ESTABLISH FUNCTIONS
 |SL NO|FUNCTIONS|
 |-----|---------|
-|1|The machine should be  able to stamp at various angles and positions.|
-|2|There should be no smudging of the ink.|
-|3|Yes the machine should detect when ink is running low.|
-|4|Yes the machine should work as we demand.|
+|1|The machine should stamp papers and store the papers.|
+|2|The machine should be  able to stamp at various angles and positions.|
+|3|There should be no smudging of the ink.|
+|4||
+|5|The machine should work as user demands.|
 
 
 
