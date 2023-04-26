@@ -22,16 +22,7 @@
 
 
 ## 4.2 [FUNCTION TREE]
-
-
-
-
-
-
-
-
-
-
+![image](https://user-images.githubusercontent.com/130955958/234477039-145f55d9-2d64-44d9-ac94-b10bd5ca0517.png)
 
 
 
