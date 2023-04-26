@@ -63,12 +63,6 @@ Design and develop an office assistant bot that is capable of performing the tas
 |1|The machine should stamp papers and store the papers.|
 |2|The machine should be  able to stamp at various angles and positions.|
 |3|There should be no smudging of the ink.|
-|4||
+|4|The machine should detect when there is no object placed.|
 |5|The machine should work as user demands.|
-
-
-
-
-
 ## PROBLEM DEFINITION VERSION 1.3
-The bot should stamp using blue ink without smudging of ink. The bot should be able to sense the paper, indicate after the completion of work or when it gets overloaded, detect when the ink runs out and avoid overstamping.
