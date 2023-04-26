@@ -24,6 +24,10 @@
 
 
 ## 3.2 BASIC SURVEY AND REQUIREMENTS
+|SL No|OBSERVATION FROM SURVEYS|REQUIREMENTS|
+|-----|------------------------|------------|
+|1|Weight of machine|It should be light in weight and it should be less than 5kg|
+|2|
 ## 3.3 IDENTIFYING CLIENT'S OBJECTIVES
 ## PROBLEM DEFINITION VERSION 1.1
 Design and develop an office assistant bot that is capable of performing the task of stamping and storing the papers. The bot should be able to work semi autonomous and efficiently without any human intervention. The robot should be able to handle various size of paper and identify the position of stamping. It should have sensors and computer vision algorithms to detect the accurate position of paper. 
