@@ -28,7 +28,7 @@
 |-----|------------------------|------------|
 |1|Weight of machine|It should be light in weight and it should be less than 5kg.|
 |2|Battery life|The machine should have capacity to stamp more number of papers.|
-|3|Cost|The budget of the machine should not worth 5000 Rs.|
+|3|Cost|The budget of the machine should not cost more than 5000 Rs.|
 |4|No of papers to be stamped|The machine should be able to stamp 5-6 papers per minute.|
 |5|Materials to be uesd| Materials used to build machine should be light in weight and less harmful.|
 |6|Nature of machine|Machine should be user friendlyand semi automatic.|
