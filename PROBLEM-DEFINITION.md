@@ -8,7 +8,7 @@
 |4|Should the machine be automatic or manual?|The machine should semi automatic.|
 |5|Should the machine be portable or fixed?|The machine should be portable.|
 |6|How can the machine be optimized to reduce its power consumption?|The machine should consume less power.|
-|7|What should be the nature of machine?|The machine should be user friendly for ease of operation.|
+|7|What should be the nature of machine?|The machine should be user friendly .|
 |8|What should be the colour of ink to stamp the papers?|The ink colour should be in blue colour.|
 |9|What should be the budget of machine?|The machine should not cost 5000.|
 |10|What should be the colour of machine?|The machine should be black/white in colour|
