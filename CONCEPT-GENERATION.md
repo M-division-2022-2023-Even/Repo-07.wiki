@@ -67,6 +67,8 @@
 
 
 ## 4.3 [MORPHOLOGICAL CHART]
+<img width="551" alt="image" src="https://user-images.githubusercontent.com/130955958/234476521-5763b5d2-fb31-41af-960e-cf3d3a204bfb.png">
+
 ## 4.4 GENERATED CONCEPTS
 
 ## DESIGN 1:
