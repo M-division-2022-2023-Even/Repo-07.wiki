@@ -37,14 +37,14 @@
 ## 3.3 IDENTIFYING CLIENT'S OBJECTIVES
 |SL NO|OBJECTIVES|
 |-----|----------|
-|1|The speed of the machine should be fast|
+|1|The speed of the machine should be efficient|
 |2|It should make no noise or least noise|
 |3|The machine should semi-automatic|
 |4|The machine should be portable|
 |5|The machine should consume less power|
-|6|The machine should be user friendly for ease of operation|
+|6|The machine should be user friendly|
 ## PROBLEM DEFINITION VERSION 1.1
-Design and develop an office assistant bot that is capable of performing the task of stamping and storing the papers. The bot should be able to work semi autonomous and efficiently without any human intervention. The robot should be able to handle various size of paper and identify the position of stamping. It should have sensors and computer vision algorithms to detect the accurate position of paper. 
+Design and develop an office assistant bot that is capable of performing the task of stamping and storing the papers. The bot should be able to work semi autonomous and efficiently without any human intervention. The machine should be portable and user friendly. The speed of the machine should be efficent and it should make less noise and should consume less power.|
 ## 3.4 IDENTIFY CONSTRAINTS
 |SL NO|CONSTRAINTS|
 |-----|-----------|
