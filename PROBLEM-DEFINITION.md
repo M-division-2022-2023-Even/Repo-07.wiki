@@ -2,24 +2,24 @@
 ## 3.1 QUESTION AND ANSWER
 |SL No|QUESTIONS|ANSWERS|
 |-----|---------|-------|
-|1|What work do you expect from this bot?|
-|2|What should be the speed of machine?|
-|3|Any environmental friendly input for the construction of bot.?|
-|4|Should the machine be automatic or manual?|
-|5|Should the machine be portable or fixed?|
-|6|How can the machine be optimized to reduce its power consumption?|
-|7|What should be the nature of machine?|
-|8|What should be the colour of ink to stamp the papers?|
-|9|What should be the budget of machine?|
-|10|What should be the colour of machine?|
-|11|What should be the battery life of machine|
-|12|What should be the capacity of machine to hold the papers?|
-|13|What should be the maximum size of machine?|
-|14|What should be the weight of machine?|
-|15|What are special features of machine?|
-|16|Do you have any particular instruction?|
-|17|Should the machine detect when ink is running low?|
-|18|Does the machine perform similsr work as we demand?|
+|1|What work do you expect from this bot?|To stamp the papers.|
+|2|What should be the speed of machine?|The speed of the machine should be fast.|
+|3|Any environmental friendly input for the construction of bot.?|It should make no noise or least noise|
+|4|Should the machine be automatic or manual?|The machine should semi automatic.|
+|5|Should the machine be portable or fixed?|The machine should be portable.|
+|6|How can the machine be optimized to reduce its power consumption?|The machine should consume less power.|
+|7|What should be the nature of machine?|The machine should be user friendly for ease of operation.|
+|8|What should be the colour of ink to stamp the papers?|The ink colour should be in blue colour.|
+|9|What should be the budget of machine?|The machine should not cost 5000.|
+|10|What should be the colour of machine?|The machine should be black/white in colour|
+|11|What should be the battery life of machine|The machine should work continuously at least for 1-2 hr.|
+|12|What should be the capacity of machine to hold the papers?|The machine should hold minimum 10 papers.|
+|13|What should be the maximum size of machine?|The size of the machine should be 2ft*2ft*2ft.|
+|14|What should be the weight of machine?|The weight of machine should be less than 5kg.|
+|15|What are special features of machine?|The machine should be  able to stamp at various angles and positions.|
+|16|Do you have any particular instruction?|There should be no smudging of the ink.|
+|17|Should the machine detect when ink is running low?|Yes the machine should detect when ink is running low.|
+|18|Does the machine perform similsr work as we demand?|Yes the machine should work as we demand.
 
 
 
