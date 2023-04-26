@@ -26,7 +26,7 @@
 ## 3.2 BASIC SURVEY AND REQUIREMENTS
 |SL No|OBSERVATION FROM SURVEYS|REQUIREMENTS|
 |-----|------------------------|------------|
-|1|Weight of machine|It should be light in weight and it should be less than 5kg|
+|1|Weight of machine|It should be light in weight and it should be less than 5kg.|
 |2|Battery life|The machine should have capacity to stamp more number of papers.|
 |3|Cost|The budget of the machine should not worth 5000 Rs.|
 |4|No of papers to be stamped|The machine should be able to stamp 5-6 papers per minute.|
