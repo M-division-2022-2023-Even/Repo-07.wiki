@@ -50,13 +50,12 @@ Design and develop an office assistant bot that is capable of performing the tas
 |-----|-----------|
 |1|The ink colour should be in blue colour|
 |2|The machine should not cost 5000|
-|3|The machine should be black/white in colour|
-|4|The machine should work continuously at least for 1-2 hours|
-|5|The machine should hold minimum 10 papers|
-|6|The size of the machine should be 2ft*2ft*2ft|
-|7|The weight of machine should be less than 5kg|
+|3|The machine should work continuously at least for 1-2 hours|
+|4|The machine should hold minimum 10 papers|
+|5|The size of the machine should be 2ft*2ft*2ft|
+|6|The weight of machine should be less than 5kg|
 ## PROBLEM DEFINITION VERSION 1.2
-Design and develop an office assistant bot that is capable of performing the task of stamping and storing the papers.
+Design and develop an office assistant bot that is capable of performing the task of stamping and storing the papers.The ink colour of the machine should be blue, and the machine should not cost 5000. Additionally, the machine should be  able to work continuously for at least 1-2 hours, and hold a minimum of 10 papers. The size of the machine should be 2ft2ft2ft, and its weight should be less than 5kg. The goal is to find a machine that satisfies all of these constraints.
   
 ## 3.5 ESTABLISH FUNCTIONS
 |SL NO|FUNCTIONS|
