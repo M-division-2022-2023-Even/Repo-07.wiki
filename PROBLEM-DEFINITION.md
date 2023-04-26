@@ -27,7 +27,13 @@
 |SL No|OBSERVATION FROM SURVEYS|REQUIREMENTS|
 |-----|------------------------|------------|
 |1|Weight of machine|It should be light in weight and it should be less than 5kg|
-|2|
+|2|Battery life|The machine should have capacity to stamp more number of papers.|
+|3|Cost|The budget of the machine should not worth 5000 Rs.|
+|4|No of papers to be stamped|The machine should be able to stamp 5-6 papers per minute.|
+|5|Materials to be uesd| Materials used to build machine should be light in weight and less harmful.|
+|6|Nature of machine|Machine should be user friendlyand semi automatic.|
+
+ 
 ## 3.3 IDENTIFYING CLIENT'S OBJECTIVES
 ## PROBLEM DEFINITION VERSION 1.1
 Design and develop an office assistant bot that is capable of performing the task of stamping and storing the papers. The bot should be able to work semi autonomous and efficiently without any human intervention. The robot should be able to handle various size of paper and identify the position of stamping. It should have sensors and computer vision algorithms to detect the accurate position of paper. 
