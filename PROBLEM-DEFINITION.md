@@ -18,8 +18,8 @@
 |14|What should be the weight of machine?|The weight of machine should be less than 5kg.|
 |15|What are special features of machine?|The machine should be  able to stamp at various angles and positions.|
 |16|Do you have any particular instruction?|There should be no smudging of the ink.|
-|17|Should the machine detect when ink is running low?|Yes the machine should detect when ink is running low.|
-|18|Does the machine perform similsr work as we demand?|Yes the machine should work as we demand.
+|17|Should the machine detect when there is no object placed?|Yes the machine should detect when there is no object placed.|
+|18|Does the machine perform similar work as we demand?|Yes the machine should work according to user inputs.|
 
 
 
