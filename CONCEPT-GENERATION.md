@@ -1,30 +1,27 @@
 # 4.1 ESTABLISHING FUNCTIONS
-Functions from User Perspective:
-|Able to stamp the papers|
-|Able to store papers|
+|SL NO|FUNCTIONS FROM USER PERSPECTIVE|FUNCTIONS FROM DESIGNER PERSPECTIVE|
+|-----|------------------------------|-----------------------------------|
+|1|Able to stamp papers |Sense the paper|
+|2|Able to store papers |Hold the paper|
+|3||Move paper to stamping section|
+|4||Stop the paper|
+|5||Check ink availability|
+|6||Store ink|
+|7||Place stamp on paper|
+|8||Stamp the paper|
+|9||Sense stamped paper|
+|10||Move paper to withdraw section|
+|11||Release the paper|
+|12||Indicate process completion|
+|13||Able to store maximum papers|
+|14||Avoid over stamping|
+|15||Adjustment of different size of paper|
+|16||Switch on and off|
+|17||Not crumble the paper|
+|18||Sequence wise storing of stamped papers|
 
-Functions from Designer perspective:
-Sense the paper.
-Hold the paper.
-Move paper to stamping section.
-Stop the paper.
-Check ink availability.
-Store ink.
-Place stamp on paper.
-Stamp the paper.
-Sense stamped paper.
-Move paper to withdrawal section.
-Release the paper.
-Indicate process completion.
-Able to store maximum papers.
-Avoid over stamping.
-Adjustment of different size of paper.
-Switch on and off.
-Not crumble the paper.
-Sequence wise storing of stamped papers.
 
 ## 4.2 [FUNCTION TREE]
-
 ## 4.3 [MORPHOLOGICAL CHART]
 ## 4.4 GENERATED CONCEPTS
 
