@@ -58,5 +58,7 @@ Design and develop an office assistant bot that is capable of performing the tas
 ## PROBLEM DEFINITION VERSION 1.2
 It should be able to stamp one paper at once. The bot should cost around 5000-6000 rupees with the dimensions of 2ft*2ft*2ft and weight less than 5 kg having a battery life upto 1-2 hours. The bot should be able to hold minimum 10 papers at once.   
 ## 3.5 ESTABLISH FUNCTIONS
+|SL NO|FUNCTIONS|
+|-----|---------|
 ## PROBLEM DEFINITION VERSION 1.3
 The bot should stamp using blue ink without smudging of ink. The bot should be able to sense the paper, indicate after the completion of work or when it gets overloaded, detect when the ink runs out and avoid overstamping.
