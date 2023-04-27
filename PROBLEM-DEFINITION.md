@@ -37,7 +37,7 @@
 ## 3.3 IDENTIFYING CLIENT'S OBJECTIVES
 |SL NO|OBJECTIVES|
 |-----|----------|
-|1|The speed of the machine should be efficient|
+|1|The machine should be efficient|
 |2|It should make no noise or least noise|
 |3|The machine should semi-automatic|
 |4|The machine should be portable|
