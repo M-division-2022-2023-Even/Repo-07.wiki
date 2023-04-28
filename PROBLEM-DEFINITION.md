@@ -3,7 +3,7 @@
 |SL No|QUESTIONS|ANSWERS|
 |-----|---------|-------|
 |1|What work do you expect from this bot?|To stamp the papers.|
-|2|What should be the speed of machine?|The speed of the machine should be efficient.|
+|2|How do you expect the design of the body to be? | Should not accomodate large space.|
 |3|Any environmental friendly input for the construction of bot.?|It should make no noise or least noise|
 |4|Should the machine be automatic or manual?|The machine should semi automatic.|
 |5|Should the machine be portable or fixed?|The machine should be portable.|
