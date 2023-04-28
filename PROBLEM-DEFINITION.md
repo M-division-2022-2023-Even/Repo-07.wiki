@@ -37,7 +37,7 @@
 ## 3.3 IDENTIFYING CLIENT'S OBJECTIVES
 |SL NO|OBJECTIVES|
 |-----|----------|
-|1|How do you expect the design of the body to be? | Should not accomodate large space.|
+|1|The machine should not accomodate large space.|
 |2|It should make no noise or least noise|
 |3|The machine should semi-automatic|
 |4|The machine should be portable|
