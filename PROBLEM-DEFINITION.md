@@ -44,7 +44,7 @@
 |5|The machine should consume less power|
 |6|The machine should be user friendly|
 ## PROBLEM DEFINITION VERSION 1.1
-Design and develop an office assistant bot that is capable of performing the task of stamping and storing the papers. The bot should be able to work semi autonomous and efficiently without any human intervention. The machine should be portable and user friendly. The speed of the machine should be efficient and it should make less noise and should consume less power.|
+Design and develop an office assistant bot that is capable of performing the task of stamping and storing the papers. The bot should be able to work semi autonomous and efficiently without any human intervention. The machine should be portable and user friendly. The machine should not accomodate large space and it should make less noise and should consume less power.|
 ## 3.4 IDENTIFY CONSTRAINTS
 |SL NO|CONSTRAINTS|
 |-----|-----------|
