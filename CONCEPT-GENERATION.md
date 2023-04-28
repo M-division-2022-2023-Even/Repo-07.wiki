@@ -1,4 +1,4 @@
-# 4.1 ESTABLISHING FUNCTIONS
+##  4.1 ESTABLISHING FUNCTIONS
 |SL NO|FUNCTIONS FROM USER PERSPECTIVE|FUNCTIONS FROM DESIGNER PERSPECTIVE|
 |-----|------------------------------|-----------------------------------|
 |1|Able to stamp papers |Sense the paper|
