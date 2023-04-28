@@ -58,7 +58,8 @@
 
 
 ## 4.3 [MORPHOLOGICAL CHART]
-<img width="551" alt="image" src="https://user-images.githubusercontent.com/130955958/234476521-5763b5d2-fb31-41af-960e-cf3d3a204bfb.png">
+<img width="551" alt="image" src="https://user-images.githubusercontent.com/130955958/235236478-9049fdf9-e4ca-46f4-bcfa-9142abc0929e.png">
+
 
 ## 4.4 GENERATED CONCEPTS
 
