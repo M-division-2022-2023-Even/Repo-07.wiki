@@ -5,7 +5,7 @@
 |2|Able to store papers |Hold the paper|
 |3||Move paper to stamping section|
 |4||Stop the paper|
-|5||Check ink availability|
+|5||Movement of stamp|
 |6||Store ink|
 |7||Place stamp on paper|
 |8||Stamp the paper|
