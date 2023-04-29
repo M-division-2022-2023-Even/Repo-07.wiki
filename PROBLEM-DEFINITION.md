@@ -7,17 +7,17 @@
 |3|Any environmental friendly input for the construction of bot.?|It should make less noise.|
 |4|Should the machine be automatic or manual?|The machine should semi automatic.|
 |5|Should the machine be portable or fixed?|The machine should be portable.|
-|7|What should be the nature of machine?|The machine should be user friendly .|
-|8|What should be the colour of ink to stamp the papers?|The ink should be blue in colour.|
-|9|What should be the budget of machine?|The machine should not cost more than 5000.|
-|11|What should be the battery life of machine|The machine should work continuously at least for 1-2 hr.|
-|12|What should be the capacity of machine to hold the papers?|The machine should hold minimum 10 papers.|
-|13|What should be the maximum size of machine?|The size of the machine should be 2ft*2ft*2ft.|
-|14|What should be the weight of machine?|The weight of machine should be less than 5kg.|
-|15|What are special features of machine?|The machine should be  able to stamp at various angles and positions.|
-|16|Do you have any particular instruction?|There should be no smudging of the ink.|
-|17|Should the machine detect when there is no object placed?|Yes, the machine should detect when there is no object placed.|
-|18|Does the machine perform similar work as the input given by the user?|Yes, the machine should work according to user inputs.|
+|6|What should be the nature of machine?|The machine should be user friendly .|
+|7|What should be the colour of ink to stamp the papers?|The ink should be blue in colour.|
+|8|What should be the budget of machine?|The machine should not cost more than 5000.|
+|9|What should be the battery life of machine|The machine should work continuously at least for 1-2 hr.|
+|10|What should be the capacity of machine to hold the papers?|The machine should hold minimum 10 papers.|
+|11|What should be the maximum size of machine?|The size of the machine should be 2ft*2ft*2ft.|
+|12|What should be the weight of machine?|The weight of machine should be less than 5kg.|
+|13|What are special features of machine?|The machine should be  able to stamp at various angles and positions.|
+|14|Do you have any particular instruction?|There should be no smudging of the ink.|
+|15|Should the machine detect when there is no object placed?|Yes, the machine should detect when there is no object placed.|
+|16|Does the machine perform similar work as the input given by the user?|Yes, the machine should work according to user inputs.|
 
 
 
